@@ -60,5 +60,3 @@ Qwen answers Business too often.
 Run experiments of your own.
 In `student.py` you can change `TEMPERATURE`, `VOCABULARY` and `HUMAN_LABELS`.
 In `teacher.py` you can change `MODEL` and `INSTRUCTION`, and `Qwen/Qwen2.5-1.5B-Instruct` is the next size up.
-
-How many human labels does the student need to do as well as it does from Qwen's answers?
