@@ -35,8 +35,8 @@ def word_bag(texts):
 
 items, test_items = word_bag(news["train"]["texts"]), word_bag(news["test"]["texts"])
 
-lean = qwen.mean(0)
-corrected, corrected_test = qwen - lean, qwen_test - lean
+average = qwen.mean(0)
+corrected, corrected_test = qwen - average, qwen_test - average
 
 
 def train(items, targets, loss_fn):
@@ -71,7 +71,7 @@ students = {
 
 print(f"{len(items):,} news items to learn from, {len(test_items):,} to test on\n")
 print(f"{'Qwen, as asked':34s} {right(qwen_test.argmax(-1)):.1%}")
-print(f"{'Qwen, with its lean corrected':34s} {right(corrected_test.argmax(-1)):.1%}")
+print(f"{'Qwen, averages subtracted':34s} {right(corrected_test.argmax(-1)):.1%}")
 for name, student in students.items():
     print(f"{name:34s} {right(student(test_items).argmax(-1)):.1%}")
 

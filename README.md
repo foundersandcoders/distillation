@@ -39,7 +39,7 @@ This trains four students and prints how many of the 1,000 test items each one g
 3,000 news items to learn from, 1,000 to test on
 
 Qwen, as asked                     63.7%
-Qwen, with its lean corrected      82.3%
+Qwen, averages subtracted          82.3%
 student, Qwen's top answers        79.0%
 student, Qwen's probabilities      80.4%
 student, 3,000 human labels        83.2%
